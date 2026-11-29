@@ -13,7 +13,7 @@ export const APPS = [
     category: 'Course Planning',
     color: '#173A78',
     description:
-      'Search Hamilton College courses, build up to three weekly schedules a semester with time-conflict checking, and add them to your calendar.',
+      'Instantly plan out your whole semester schedule on one page, then export it to your Google Calendar in one click.',
     stats: [
       { value: '5x faster', label: 'than student planning' },
       { value: '100%', label: 'user-friendly' },
@@ -27,7 +27,7 @@ export const APPS = [
     name: 'HamEats',
     category: 'Campus Life',
     color: '#43699A',
-    description: 'Today\'s menus and hours for every Hamilton dining hall and cafe, on one page.',
+    description: 'See today\'s menus for every Hamilton dining hall and cafe, and get notified when your favorite meal is being served.',
     stats: [
       { value: '1200+', label: 'All time users' },
       { value: '7', label: 'Dining menus' },
