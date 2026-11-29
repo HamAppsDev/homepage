@@ -68,7 +68,7 @@ export const GROUPS = [
 export const MEMBERS = [
   { name: 'Brandon Niles Taylor', year: '28', group: 'Board', position: 'President', title: 'Product Manager', github: 'brandonnilestaylor', photo: '/team/brandon-niles-taylor.jpg' },
   { name: 'Zhuo (Philip) Li', year: '29', group: 'Board', position: 'Vice President', title: 'Product Designer', github: 'flp-lab', photo: '/team/philip-li.jpg' },
-  { name: 'Haiqi Lyu', year: '29', group: 'Board', position: 'Treasurer', title: 'Graphic Designer', photo: '/team/haiqi-lyu-2.jpg' },
+  { name: 'Haiqi Lyu', year: '29', group: 'Board', position: 'Treasurer', title: 'Brand Designer', photo: '/team/haiqi-lyu-2.jpg' },
   { name: 'Maung Thein Nyunt', year: '28', group: 'Board', position: 'Secretary', title: 'Quality Assurance', photo: '/team/maung-thein-nyunt.jpg' },
   { name: 'Jun Seo', year: '27', group: 'Members', title: 'Quality Assurance', photo: '/team/jun-seo.jpg' },
   { name: 'Ian Chang', year: '28', group: 'Members', title: 'Quality Assurance', photo: '/team/ian-chang.jpg' },
