@@ -153,6 +153,21 @@ a {
   color: var(--gold);
 }
 
+.nav-join {
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--blue-deep);
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.nav-join:hover {
+  background: var(--gold-hover);
+  transform: translateY(-1px);
+}
+
 /* ---------- hero ---------- */
 .hero {
   position: relative;
