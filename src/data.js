@@ -72,5 +72,6 @@ export const MEMBERS = [
   { name: 'Maung Thein Nyunt', year: '28', group: 'Board', position: 'Secretary', title: 'Quality Assurance', photo: '/team/maung-thein-nyunt.jpg' },
   { name: 'Jun Seo', year: '27', group: 'Members', title: 'Quality Assurance', photo: '/team/jun-seo.jpg' },
   { name: 'Ian Chang', year: '28', group: 'Members', title: 'Quality Assurance', photo: '/team/ian-chang.jpg' },
+  { name: 'Sullivan Gaffney', year: '28', group: 'Members', title: 'Quality Assurance', photo: '/team/sullivan-gaffney.jpg' },
 ]
 
