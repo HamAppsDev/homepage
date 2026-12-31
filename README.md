@@ -9,7 +9,7 @@ One page with four parts:
 - **Create the Next HamApp:** how to build with the club. The **Join Us** button is a placeholder for now.
 - **Meet the Team:** the roster, grouped into Board and Members.
 
-The header's Instagram link is also a placeholder.
+The header's Instagram icon links to [@hamappsdev](https://www.instagram.com/hamappsdev/).
 
 ## How HamApps is organized
 
