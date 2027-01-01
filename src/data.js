@@ -64,14 +64,22 @@ export const GROUPS = [
   { name: 'Members', layout: 'compact' },
 ]
 
-// Current roster.
+// Current roster. No `photo` = default profile icon.
 export const MEMBERS = [
-  { name: 'Brandon Niles Taylor', year: '28', group: 'Board', position: 'President', title: 'Product Manager', github: 'brandonnilestaylor', photo: '/team/brandon-niles-taylor.jpg' },
-  { name: 'Zhuo (Philip) Li', year: '29', group: 'Board', position: 'Vice President', title: 'Product Designer', github: 'flp-lab', photo: '/team/philip-li.jpg' },
-  { name: 'Haiqi Lyu', year: '29', group: 'Board', position: 'Treasurer', title: 'Brand Designer', photo: '/team/haiqi-lyu-2.jpg' },
-  { name: 'Maung Thein Nyunt', year: '28', group: 'Board', position: 'Secretary', title: 'Quality Assurance', photo: '/team/maung-thein-nyunt.jpg' },
-  { name: 'Jun Seo', year: '27', group: 'Members', title: 'Quality Assurance', photo: '/team/jun-seo.jpg' },
+  { name: 'Brandon Niles Taylor', year: '28', group: 'Board', position: 'President', title: 'Product Manager & Developer', github: 'brandonnilestaylor', photo: '/team/brandon-niles-taylor.jpg' },
+  { name: 'Zhuo (Philip) Li', year: '29', group: 'Board', position: 'Vice President', title: 'Product Designer & Developer', github: 'flp-lab', photo: '/team/philip-li.jpg' },
+  { name: 'Haiqi Lyu', year: '29', group: 'Board', position: 'Treasurer', title: 'Graphic Designer', photo: '/team/haiqi-lyu-2.jpg' },
+  { name: 'Maung Thein Nyunt', year: '28', group: 'Board', position: 'Secretary', title: 'Quality Assurance & Developer', photo: '/team/maung-thein-nyunt.jpg' },
+  { name: 'Jun Seo', year: '27', group: 'Members', title: 'Developer', photo: '/team/jun-seo.jpg' },
   { name: 'Ian Chang', year: '28', group: 'Members', title: 'Quality Assurance', photo: '/team/ian-chang.jpg' },
   { name: 'Sullivan Gaffney', year: '28', group: 'Members', title: 'Quality Assurance', photo: '/team/sullivan-gaffney.jpg' },
+  { name: 'Oleg Aleksandrovich Golev', group: 'Members', title: 'Developer' },
+  { name: 'Panharith Pov', group: 'Members', title: 'Developer' },
+  { name: 'Alex Yang', group: 'Members', title: 'Developer' },
+  { name: 'Joseph Nguyen', group: 'Members', title: 'Developer' },
+  { name: 'Soren Lera', group: 'Members', title: 'Developer' },
+  { name: 'Brian Chang', group: 'Members', title: 'Developer' },
+  { name: 'Jesse Smith', group: 'Members', title: 'Developer' },
+  { name: 'John Tsogt', group: 'Members', title: 'Developer' },
 ]
 
