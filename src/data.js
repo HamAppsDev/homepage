@@ -73,7 +73,6 @@ export const MEMBERS = [
   { name: 'Jun Seo', year: '27', group: 'Members', title: 'Developer', photo: '/team/jun-seo.jpg' },
   { name: 'Ian Chang', year: '28', group: 'Members', title: 'Quality Assurance', photo: '/team/ian-chang.jpg' },
   { name: 'Sullivan Gaffney', year: '28', group: 'Members', title: 'Quality Assurance', photo: '/team/sullivan-gaffney.jpg' },
-  { name: 'Oleg Aleksandrovich Golev', group: 'Members', title: 'Developer' },
   { name: 'Panharith Pov', group: 'Members', title: 'Developer' },
   { name: 'Alex Yang', group: 'Members', title: 'Developer' },
   { name: 'Joseph Nguyen', group: 'Members', title: 'Developer' },
